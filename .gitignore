@@ -1,0 +1,127 @@
+# 🔒 Security-Sensitive Files
+# This .gitignore ensures security-related files are never committed
+
+# Secrets and API Keys
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.key
+*.pem
+*.p12
+*.pfx
+secrets.txt
+api-keys.txt
+credentials.json
+service-account.json
+
+# Personal Access Tokens
+*.token
+*.github-token
+gh-token-*
+access-token-*
+
+# SSH Keys
+id_rsa
+id_dsa
+id_ecdsa
+id_ed25519
+*.pub
+known_hosts
+authorized_keys
+
+# Certificates
+*.crt
+*.cer
+*.p12
+*.keystore
+*.jks
+
+# Database Connection Files
+database.yml
+db-connection.js
+connection-string.txt
+
+# Build Artifacts with Secrets
+dist/
+build/
+*.min.js (when containing secrets)
+
+# Logs that might contain sensitive info
+*.log
+logs/
+debug.log
+error.log
+access.log
+
+# Editor files with sensitive data
+.vscode/settings.json (if containing tokens)
+.idea/ (if containing sensitive configs)
+*.swp
+*.swo
+
+# Package manager lock files (if they contain security info)
+# Note: Usually don't ignore package-lock.json, but be careful
+# package-lock.json
+
+# Temporary files
+tmp/
+temp/
+.tmp/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Security scan results (may contain sensitive info)
+security-report.html
+vulnerability-report.json
+dependency-report.json
+*scan-results.json
+
+# Local development files
+.local
+.local-*
+local-*
+
+# Environment-specific configs
+config.local.js
+settings.local.json
+env.local
+
+# Docker
+docker-compose.override.yml
+.dockerignore (if containing secrets)
+
+# CI/CD specific
+.github/secrets/ (if creating local secret files)
+scripts/secrets/
+
+# IDE and Editor specific
+.vscode/launch.json (if containing debug tokens)
+.idea/workspace.xml (if containing sensitive data)
+*.sublime-project
+*.sublime-workspace
+
+# Documentation
+SECRETS.md
+PRIVATE-INFO.md
+CREDENTIALS.md
+INTERNAL.md
+
+# Custom security files
+security-*.txt
+confidential-*
+private-*
+restricted-*
